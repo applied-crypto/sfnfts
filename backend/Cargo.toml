@@ -1,0 +1,8 @@
+[workspace]
+
+members = [
+    "ledger_authority",
+    "nft",
+    "la_api",
+    "db_service"
+]
